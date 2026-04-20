@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sorry My Love</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-decor"></div>
+  <div class="floating-roses" id="floatingRoses"></div>
+
+  <button id="musicBtn" class="music-btn" type="button">Play Music</button>
+
+  <audio id="bgMusic" loop>
+    <source src="romantic-song.mp3" type="audio/mpeg" />
+  </audio>
+
+  <main class="app">
+
+    <!-- Page 1 -->
+    <section class="page active" id="page1">
+      <div class="card">
+        <h1 class="main-title">A Little Message From My Heart</h1>
+        <p class="text">
+          I know I made mistakes...<br />
+          and this little website is only for you.
+        </p>
+        <button class="next-btn" type="button" data-next="page2">Open It</button>
+      </div>
+    </section>
+
+    <!-- Page 2 -->
+    <section class="page" id="page2">
+      <div class="card rose-card">
+        <h2>I Never Wanted To Hurt You</h2>
+        <p class="text">
+          If my words or actions made your heart heavy,
+          please know my heart has been carrying that pain too.
+        </p>
+        <button class="next-btn" type="button" data-next="page3">Next</button>
+      </div>
+    </section>
+
+    <!-- Page 3 Heart -->
+    <section class="page" id="page3">
+      <div class="heart-page-wrap">
+        <div class="heart-shape">
+          <div class="heart-inner">
+            <h2>Inside My Heart...</h2>
+            <p>
+              there is only regret for hurting you,
+              and countless apologies meant only for you.
+            </p>
+            <button class="next-btn white-btn" type="button" data-next="page4">Go On</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photo 1 -->
+    <section class="page" id="page4">
+      <div class="card photo-card">
+        <h2>Our Smile</h2>
+        <div class="photo-frame">
+          <img src="images/pic1.jpg" alt="Memory 1" />
+        </div>
+        <p class="caption">
+          I am sorry for every moment I made this beautiful smile fade even a little.
+        </p>
+        <button class="next-btn" type="button" data-next="page5">Next</button>
+      </div>
+    </section>
+
+    <!-- Photo 2 -->
+    <section class="page" id="page5">
+      <div class="card photo-card">
+        <h2>Our Precious Memory</h2>
+        <div class="photo-frame">
+          <img src="images/pic2.jpg" alt="Memory 2" />
+        </div>
+        <p class="caption">
+          Every memory with you is precious, and I am sorry if I ever made any of them painful.
+        </p>
+        <button class="next-btn" type="button" data-next="page6">Next</button>
+      </div>
+    </section>
+
+    <!-- Photo 3 -->
+    <section class="page" id="page6">
+      <div class="card photo-card">
+        <h2>Your Eyes</h2>
+        <div class="photo-frame">
+          <img src="images/pic3.jpg" alt="Memory 3" />
+        </div>
+        <p class="caption">
+          I am sorry for the times your eyes searched for love and I failed to show it properly.
+        </p>
+        <button class="next-btn" type="button" data-next="page7">Next</button>
+      </div>
+    </section>
+
+    <!-- Photo 4 -->
+    <section class="page" id="page7">
+      <div class="card photo-card">
+        <h2>My Favorite Person</h2>
+        <div class="photo-frame">
+          <img src="images/pic4.jpg" alt="Memory 4" />
+        </div>
+        <p class="caption">
+          You have always been my favorite person, and I am deeply sorry if I ever made you doubt that.
+        </p>
+        <button class="next-btn" type="button" data-next="page8">Next</button>
+      </div>
+    </section>
+
+    <!-- Photo 5 -->
+    <section class="page" id="page8">
+      <div class="card photo-card">
+        <h2>My Safe Place</h2>
+        <div class="photo-frame">
+          <img src="images/pic5.jpg" alt="Memory 5" />
+        </div>
+        <p class="caption">
+          You are my safe place, and I am sorry if I ever became the reason for your sadness.
+        </p>
+        <button class="next-btn" type="button" data-next="page9">Next</button>
+      </div>
+    </section>
+
+    <!-- Photo 6 -->
+    <section class="page" id="page9">
+      <div class="card photo-card">
+        <h2>Still You</h2>
+        <div class="photo-frame">
+          <img src="images/pic6.jpg" alt="Memory 6" />
+        </div>
+        <p class="caption">
+          Even after every mistake, my heart still turns to you first... and says sorry.
+        </p>
+        <button class="next-btn" type="button" data-next="page10">Next</button>
+      </div>
+    </section>
+
+    <!-- Big Sorry -->
+    <section class="page" id="page10">
+      <div class="card final-card">
+        <h1 class="sorry-title">SORRY</h1>
+        <p class="text final-text">
+          I know one word cannot fix everything.<br />
+          But if my heart could speak louder than this screen,<br />
+          it would only say this again and again...<br />
+          <span>I am truly, deeply sorry.</span>
+        </p>
+        <button class="next-btn glow-btn" type="button" data-next="page11">One Last Thing</button>
+      </div>
+    </section>
+
+    <!-- Final -->
+    <section class="page" id="page11">
+      <div class="card">
+        <h1 class="main-title small-title">Please Forgive Me</h1>
+        <p class="text">
+          I do not want perfect words.<br />
+          I just want one chance to make things softer, kinder, and better.
+        </p>
+        <p class="text">
+          If I ever made you cry, I am sorry.<br />
+          If I ever made you feel unloved, I am sorry.<br />
+          If I ever made you feel alone, I am sorry.
+        </p>
+        <p class="text gold-text">
+          You matter to me more than my ego, more than my mistakes, more than anything.
+        </p>
+        <p class="text last-text">
+          I am sorry... and I still choose you with all my heart.
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

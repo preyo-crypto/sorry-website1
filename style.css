@@ -1,0 +1,421 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg1: #1a0509;
+  --bg2: #4e0b18;
+  --bg3: #7d1630;
+  --white: #fff7fa;
+  --soft: #ffdce7;
+  --pink: #ff5f8f;
+  --deep: #d81b60;
+  --gold: #ffd98f;
+  --glass: rgba(255, 255, 255, 0.12);
+  --glass-border: rgba(255, 255, 255, 0.18);
+  --shadow: 0 15px 40px rgba(0, 0, 0, 0.35);
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100%;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  color: var(--white);
+  background:
+    radial-gradient(circle at top left, rgba(255, 95, 143, 0.22), transparent 20%),
+    radial-gradient(circle at bottom right, rgba(255, 217, 143, 0.10), transparent 18%),
+    linear-gradient(135deg, var(--bg1), var(--bg2), var(--bg3));
+  overflow-x: hidden;
+  overflow-y: auto;
+  position: relative;
+}
+
+.bg-decor {
+  position: fixed;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(255,255,255,0.04), transparent 45%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.app {
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+.page {
+  display: none;
+  min-height: 100vh;
+  width: 100%;
+  padding: 90px 16px 32px;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.6s ease;
+}
+
+.page.active {
+  display: flex;
+}
+
+.card {
+  width: 100%;
+  max-width: 760px;
+  background: var(--glass);
+  border: 1px solid var(--glass-border);
+  border-radius: 28px;
+  padding: 30px 18px;
+  text-align: center;
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: var(--shadow);
+}
+
+.main-title,
+.sorry-title {
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+}
+
+.main-title {
+  font-size: 3rem;
+  color: #fff2f6;
+  margin-bottom: 18px;
+}
+
+.small-title {
+  font-size: 2.8rem;
+}
+
+h2 {
+  font-size: 1.7rem;
+  margin-bottom: 16px;
+  color: #fff3f7;
+}
+
+.text {
+  font-size: 1rem;
+  line-height: 1.9;
+  color: var(--soft);
+  margin-bottom: 18px;
+}
+
+.gold-text {
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.last-text {
+  font-weight: 700;
+}
+
+.next-btn,
+.music-btn {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  border-radius: 999px;
+  padding: 13px 24px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.next-btn {
+  background: linear-gradient(135deg, var(--pink), var(--deep));
+  color: white;
+  box-shadow: 0 10px 24px rgba(216, 27, 96, 0.35);
+}
+
+.next-btn:hover {
+  transform: translateY(-2px) scale(1.02);
+}
+
+.white-btn {
+  background: white;
+  color: #c2185b;
+}
+
+.music-btn {
+  position: fixed;
+  top: 12px;
+  right: 12px;
+  z-index: 20;
+  background: rgba(255, 255, 255, 0.18);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(8px);
+}
+
+.rose-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.rose-card::before,
+.rose-card::after {
+  content: "🌹";
+  position: absolute;
+  font-size: 2rem;
+  opacity: 0.2;
+}
+
+.rose-card::before {
+  top: 15px;
+  left: 15px;
+}
+
+.rose-card::after {
+  right: 15px;
+  bottom: 15px;
+}
+
+/* Heart page */
+.heart-page-wrap {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.heart-shape {
+  width: 260px;
+  height: 260px;
+  position: relative;
+  transform: rotate(-45deg);
+  background: linear-gradient(135deg, #ff4f85, #b50f41);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+  margin: 30px 0;
+}
+
+.heart-shape::before,
+.heart-shape::after {
+  content: "";
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  background: linear-gradient(135deg, #ff4f85, #b50f41);
+  border-radius: 50%;
+}
+
+.heart-shape::before {
+  top: -130px;
+  left: 0;
+}
+
+.heart-shape::after {
+  top: 0;
+  left: 130px;
+}
+
+.heart-inner {
+  position: absolute;
+  inset: 0;
+  transform: rotate(45deg);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 22px;
+}
+
+.heart-inner h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.heart-inner p {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #fff4f7;
+  margin-bottom: 14px;
+}
+
+/* Photo */
+.photo-card {
+  max-width: 560px;
+}
+
+.photo-frame {
+  width: 100%;
+  max-width: 380px;
+  margin: 0 auto 18px;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.16);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.28);
+  background: rgba(255,255,255,0.08);
+}
+
+.photo-frame img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.caption {
+  color: var(--gold);
+  font-size: 0.98rem;
+  line-height: 1.85;
+  margin-bottom: 18px;
+}
+
+/* Final */
+.final-card {
+  background: linear-gradient(145deg, rgba(255,255,255,0.14), rgba(255,255,255,0.08));
+}
+
+.sorry-title {
+  font-size: 4.6rem;
+  color: #fff1f5;
+  margin-bottom: 16px;
+  letter-spacing: 2px;
+}
+
+.final-text span {
+  color: var(--gold);
+  font-weight: 700;
+}
+
+.glow-btn {
+  animation: pulse 1.8s infinite;
+}
+
+/* Floating roses */
+.floating-roses {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.rose {
+  position: absolute;
+  bottom: -40px;
+  opacity: 0.35;
+  animation: floatRose linear forwards;
+}
+
+@keyframes floatRose {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.35;
+  }
+  100% {
+    transform: translateY(-110vh) rotate(12deg);
+    opacity: 0;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 95, 143, 0.55);
+  }
+  70% {
+    box-shadow: 0 0 0 18px rgba(255, 95, 143, 0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 95, 143, 0);
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .page {
+    padding-top: 80px;
+    padding-bottom: 28px;
+  }
+
+  .card {
+    padding: 26px 16px;
+    border-radius: 24px;
+  }
+
+  .main-title {
+    font-size: 2.35rem;
+  }
+
+  .small-title {
+    font-size: 2.2rem;
+  }
+
+  .sorry-title {
+    font-size: 3.8rem;
+  }
+
+  h2 {
+    font-size: 1.35rem;
+  }
+
+  .text,
+  .caption {
+    font-size: 0.95rem;
+  }
+
+  .music-btn {
+    font-size: 0.9rem;
+    padding: 11px 15px;
+  }
+
+  .heart-shape {
+    width: 200px;
+    height: 200px;
+  }
+
+  .heart-shape::before,
+  .heart-shape::after {
+    width: 200px;
+    height: 200px;
+  }
+
+  .heart-shape::before {
+    top: -100px;
+  }
+
+  .heart-shape::after {
+    left: 100px;
+  }
+
+  .heart-inner {
+    padding: 16px;
+  }
+
+  .heart-inner h2 {
+    font-size: 1.1rem;
+  }
+
+  .heart-inner p {
+    font-size: 0.76rem;
+    line-height: 1.45;
+  }
+
+  .white-btn {
+    padding: 9px 15px;
+    font-size: 0.8rem;
+  }
+}
